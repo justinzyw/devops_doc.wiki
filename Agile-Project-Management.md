@@ -1,0 +1,7 @@
+Scaled Agile Framework (SAFe) 是IBM推崇的规划化敏捷方法论，具体是什么可以查看SAFe的官方网站。
+
+本DevOps实例通过一系列开源工具，支撑SAFe的Program模式（包括Program和Team两个层级），其适合的范围是单个项目，不适合组织级别的DevOps。
+
+Usage章节不会列举所有SAFe的practices，而只是列举与本DevOps实例相关的部分。项目在执行的时候，应该首先学习SAFe模型的做法，然后看其在本DevOps实例的落地方式。
+
+除SAFe外，部分项目管理流程也在本DevOps实例中有覆盖，具体见Usage章节。

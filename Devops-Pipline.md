@@ -32,4 +32,9 @@
 * Rocket.Chat：用于群组在线聊天和自动通知，还有移动端支持
   * Rocket.Chat：0.59.2
   * MongoDB：3.4.10
+* ELK: 用于日志监控
+  * Logspout: v3.2.3
+  * ElasticSearch: 5.6.3
+  * Kibana: 5.6.3
+  * Logstash: 5.6.3
 

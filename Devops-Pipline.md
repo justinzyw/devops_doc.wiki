@@ -13,7 +13,7 @@
 * Jenkins：作为持续集成和持续交付引擎，编排和驱动其他自动化工具工作。
   * Jenkins：2.60.3
 * SonarQube：用于代码质量检查
-  * Sonarqube:7.1
+  * Sonarqube: 7.1
   * Postgres：10.4-alpine
 * Nexus：用于maven，npm和docker等工具的私有库，同时也用于依赖库的proxy
   * Nexus：3.6.0

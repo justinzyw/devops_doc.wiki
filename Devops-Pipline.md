@@ -3,10 +3,19 @@
 现有的DevOps工具包括：
 
 * OpenLDAP（必需）：用于用户创建和维护，不再需要在各个工具中单独创建用户。
+  * OpenLDAP:
+  * phpldapadmin:
 * Bookstack：wiki工具，用于需求文档记录
   * Bookstack：0.20.3
+  * mysql
 * draw.io：作图工具，用于需求文档记录
   * draw.io: 8.5.15
+* Nextcloud: 私有云存储网盘，用于存储项目文档
+  * Nextcloud: 13.0.4
+  * mysql: 5.7.22
+* Kanboard: 看板工具，用于产品规划故事墙，也可用于敏捷的kanban的实现
+  * Kanboard: 1.2.4
+  * mysql: 5.7.22
 * Gitlab：其Issue功能用于敏捷story和kanban的实现，其repository功能提供git代码库
   * Gitlab：10.8.1-ce.0
   * Postgres：10.4-alpine
@@ -18,14 +27,14 @@
 * Nexus：用于maven，npm和docker等工具的私有库，同时也用于依赖库的proxy
   * Nexus：3.6.0
 * Maven：用于java项目打包
-  * maven：3.5.0-alpine
+  * dddddddddduuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu：3.5.0-alpine
 * NPM：用于node项目打包
   * node：7.8.0-alpine
   * npm：4.2.0 (included in node image)
 * Portainer：用于docker和docker swarm的可视化运维，便于临时修改和启停各个工具的service
   * portainer：1.16.5
 * cAdvisor：用于采集单个节点的docker容器的运行情况，现用的docker版本是：
-  * cAdvisor：v0.27.1
+  * cAdvisor：v0.27.4
 * Grafana：用于监控各个节点和docker容器的运行情况，现用的docker版本是：
   * Grafana：4.5.2
   * influxdb：1.3.6-alpine

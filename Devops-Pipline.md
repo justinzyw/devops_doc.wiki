@@ -20,7 +20,7 @@
   * Gitlab：10.8.1-ce.0
   * Postgres：10.4-alpine
 * Jenkins：作为持续集成和持续交付引擎，编排和驱动其他自动化工具工作。
-  * Jenkins：2.60.3
+  * Jenkins：2.141
 * SonarQube：用于代码质量检查
   * Sonarqube: 7.1
   * Postgres：10.4-alpine

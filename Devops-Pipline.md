@@ -9,7 +9,7 @@
   * Bookstack：0.20.3
   * mysql
 * draw.io：作图工具，用于需求文档记录
-  * draw.io: 8.5.15
+  * draw.io: 9.1.6
 * Nextcloud: 私有云存储网盘，用于存储项目文档
   * Nextcloud: 13.0.4
   * mysql: 5.7.22
